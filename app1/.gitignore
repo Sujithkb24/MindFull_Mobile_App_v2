@@ -9,3 +9,4 @@ android/app/*.jks
 android/app/*.keystore
 android/local.properties
 android/.gradle/
+android/app/google-services.json
