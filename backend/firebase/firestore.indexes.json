@@ -1,0 +1,448 @@
+{
+ "indexes": [
+  {
+   "collectionGroup": "assessments",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "studentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "submittedAt",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "assessments",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "studentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "instrumentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "submittedAt",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "mood_logs",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "studentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "date",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "recommendations",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "studentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "status",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "generatedAt",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "recommendations",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "studentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "generatedAt",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "game_sessions",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "studentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "startedAt",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "game_sessions",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "studentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "endedAt",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "game_sessions",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "studentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "gameType",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "startedAt",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "health_daily",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "studentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "date",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "counselling_requests",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "status",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "urgency",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "createdAt",
+     "order": "ASCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "counselling_requests",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "studentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "createdAt",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "appointments",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "counsellorId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "startAt",
+     "order": "ASCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "appointments",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "studentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "startAt",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "crisis_alerts",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "status",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "severity",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "createdAt",
+     "order": "ASCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "notifications",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "userId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "createdAt",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "notifications",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "userId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "read",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "createdAt",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "audit_logs",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "targetStudentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "at",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "audit_logs",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "actorId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "at",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "chat_sessions",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "studentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "lastMessageAt",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "consent_events",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "studentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "at",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "counsellor_links",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "counsellorId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "status",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "startedAt",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "counsellor_links",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "studentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "status",
+     "order": "ASCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "resources",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "active",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "tags",
+     "arrayConfig": "CONTAINS"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "users",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "role",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "status",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "createdAt",
+     "order": "DESCENDING"
+    }
+   ]
+  },
+  {
+   "collectionGroup": "chat_episodes",
+   "queryScope": "COLLECTION",
+   "fields": [
+    {
+     "fieldPath": "studentId",
+     "order": "ASCENDING"
+    },
+    {
+     "fieldPath": "endedAt",
+     "order": "DESCENDING"
+    }
+   ]
+  }
+ ],
+ "fieldOverrides": [
+  {
+   "collectionGroup": "chat_sessions",
+   "fieldPath": "expiresAt",
+   "ttlConfig": {},
+   "indexes": []
+  },
+  {
+   "collectionGroup": "messages",
+   "fieldPath": "expiresAt",
+   "ttlConfig": {},
+   "indexes": []
+  },
+  {
+   "collectionGroup": "notifications",
+   "fieldPath": "expiresAt",
+   "ttlConfig": {},
+   "indexes": []
+  },
+  {
+   "collectionGroup": "audit_logs",
+   "fieldPath": "expiresAt",
+   "ttlConfig": {},
+   "indexes": []
+  },
+  {
+   "collectionGroup": "signals",
+   "fieldPath": "expiresAt",
+   "ttlConfig": {},
+   "indexes": []
+  },
+  {
+   "collectionGroup": "idempotency_keys",
+   "fieldPath": "expiresAt",
+   "ttlConfig": {},
+   "indexes": []
+  },
+  {
+   "collectionGroup": "recommendations",
+   "fieldPath": "expiresAt",
+   "ttlConfig": {},
+   "indexes": []
+  },
+  {
+   "collectionGroup": "call_rooms",
+   "fieldPath": "expiresAt",
+   "ttlConfig": {},
+   "indexes": []
+  },
+  {
+   "collectionGroup": "insights",
+   "fieldPath": "expiresAt",
+   "ttlConfig": {},
+   "indexes": []
+  },
+  {
+   "collectionGroup": "chat_episodes",
+   "fieldPath": "expiresAt",
+   "ttlConfig": {},
+   "indexes": []
+  }
+ ]
+}

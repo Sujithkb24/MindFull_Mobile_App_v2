@@ -1,0 +1,166 @@
+{
+ "instrumentId": "sleep_study_v1",
+ "name": "Sleep and study habits",
+ "version": 2,
+ "active": true,
+ "minAge": 15,
+ "maxAge": 120,
+ "description": "Eight questions about sleep and study routines. Custom questionnaire; needs clinical review.",
+ "disclaimer": "This is a habits check for self-reflection, not a diagnosis.",
+ "timeframe": "Over the last 2 weeks",
+ "translations": {
+  "hi": {
+   "name": "नींद और पढ़ाई की आदतें",
+   "description": "नींद और पढ़ाई की दिनचर्या के बारे में आठ प्रश्न।",
+   "disclaimer": "यह आत्म-चिंतन के लिए एक आदतों की जाँच है, निदान नहीं।",
+   "timeframe": "पिछले 2 हफ़्तों में",
+   "responseScale": ["कभी नहीं", "कभी-कभार", "कभी-कभी", "अक्सर", "लगभग हमेशा"],
+   "questions": {
+    "q1": "मुझे रात को सोने में परेशानी होती है",
+    "q2": "मैं रात को बीच में उठ जाता/जाती हूँ और दोबारा सोने में कठिनाई होती है",
+    "q3": "मुझे दिन में थकान महसूस होती है",
+    "q4": "मेरा सोने और जागने का समय हर दिन बहुत बदलता रहता है",
+    "q5": "मैं बिस्तर पर लंबे समय तक फ़ोन या स्क्रीन देखता/देखती हूँ",
+    "q6": "मुझे पढ़ाई का बोझ ज़्यादा लगता है",
+    "q7": "मैं पढ़ाई को आखिरी वक़्त तक टालता/टालती हूँ",
+    "q8": "पढ़ाई करते समय ध्यान लगाना मुश्किल होता है"
+   },
+   "bands": {
+    "few_concerns": "आपकी आदतों में कम चिंता के संकेत हैं।",
+    "some_concerns": "आपकी आदतों में कुछ चिंता के संकेत हैं।",
+    "many_concerns": "आपकी आदतों में कई चिंता के संकेत हैं।"
+   }
+  },
+  "kn": {
+   "name": "ನಿದ್ರೆ ಮತ್ತು ಓದಿನ ಅಭ್ಯಾಸಗಳು",
+   "description": "ನಿದ್ರೆ ಮತ್ತು ಓದಿನ ದಿನಚರಿಯ ಬಗ್ಗೆ ಎಂಟು ಪ್ರಶ್ನೆಗಳು.",
+   "disclaimer": "ಇದು ಸ್ವಯಂ ಚಿಂತನೆಗಾಗಿ ಅಭ್ಯಾಸಗಳ ಪರಿಶೀಲನೆ, ರೋಗನಿರ್ಣಯವಲ್ಲ.",
+   "timeframe": "ಕಳೆದ 2 ವಾರಗಳಲ್ಲಿ",
+   "responseScale": ["ಎಂದಿಗೂ ಇಲ್ಲ", "ಅಪರೂಪವಾಗಿ", "ಕೆಲವೊಮ್ಮೆ", "ಆಗಾಗ್ಗೆ", "ಬಹುತೇಕ ಯಾವಾಗಲೂ"],
+   "questions": {
+    "q1": "ರಾತ್ರಿ ನಿದ್ರೆ ಬರಲು ಕಷ್ಟವಾಗುತ್ತದೆ",
+    "q2": "ರಾತ್ರಿ ಮಧ್ಯದಲ್ಲಿ ಎಚ್ಚರವಾಗಿ ಮತ್ತೆ ನಿದ್ರೆ ಬರುವುದಿಲ್ಲ",
+    "q3": "ಹಗಲಿನಲ್ಲಿ ಆಯಾಸ ಅನುಭವಿಸುತ್ತೇನೆ",
+    "q4": "ನನ್ನ ನಿದ್ರೆ ಮತ್ತು ಎಚ್ಚರದ ಸಮಯ ಪ್ರತಿದಿನ ಬಹಳ ಬದಲಾಗುತ್ತದೆ",
+    "q5": "ಹಾಸಿಗೆಯಲ್ಲಿ ದೀರ್ಘ ಸಮಯ ಫೋನ್ ಅಥವಾ ಸ್ಕ್ರೀನ್ ನೋಡುತ್ತೇನೆ",
+    "q6": "ಓದಿನ ಹೊರೆ ಹೆಚ್ಚಾಗಿ ಅನಿಸುತ್ತದೆ",
+    "q7": "ಕೊನೆಯ ಕ್ಷಣದವರೆಗೆ ಓದುವುದನ್ನು ಮುಂದಕ್ಕೆ ಹಾಕುತ್ತೇನೆ",
+    "q8": "ಓದುವಾಗ ಗಮನ ಕೇಂದ್ರೀಕರಿಸಲು ಕಷ್ಟವಾಗುತ್ತದೆ"
+   },
+   "bands": {
+    "few_concerns": "ನಿಮ್ಮ ಅಭ್ಯಾಸಗಳು ಕಡಿಮೆ ಕಳವಳಗಳನ್ನು ಸೂಚಿಸುತ್ತವೆ.",
+    "some_concerns": "ನಿಮ್ಮ ಅಭ್ಯಾಸಗಳು ಕೆಲವು ಕಳವಳಗಳನ್ನು ಸೂಚಿಸುತ್ತವೆ.",
+    "many_concerns": "ನಿಮ್ಮ ಅಭ್ಯಾಸಗಳು ಹಲವು ಕಳವಳಗಳನ್ನು ಸೂಚಿಸುತ್ತವೆ."
+   }
+  }
+ },
+ "responseScale": [
+  {
+   "value": 0,
+   "label": "Never"
+  },
+  {
+   "value": 1,
+   "label": "Rarely"
+  },
+  {
+   "value": 2,
+   "label": "Sometimes"
+  },
+  {
+   "value": 3,
+   "label": "Often"
+  },
+  {
+   "value": 4,
+   "label": "Almost always"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "text": "I have trouble falling asleep at night",
+   "domain": "sleep",
+   "reverse": false
+  },
+  {
+   "id": "q2",
+   "text": "I wake up during the night and struggle to fall back asleep",
+   "domain": "sleep",
+   "reverse": false
+  },
+  {
+   "id": "q3",
+   "text": "I feel tired during the day",
+   "domain": "sleep",
+   "reverse": false
+  },
+  {
+   "id": "q4",
+   "text": "My sleep and wake times change a lot from day to day",
+   "domain": "sleep",
+   "reverse": false
+  },
+  {
+   "id": "q5",
+   "text": "I use my phone or screen in bed for a long time",
+   "domain": "sleep",
+   "reverse": false
+  },
+  {
+   "id": "q6",
+   "text": "I feel overloaded by my studies",
+   "domain": "study",
+   "reverse": false
+  },
+  {
+   "id": "q7",
+   "text": "I put off studying until the last minute",
+   "domain": "study",
+   "reverse": false
+  },
+  {
+   "id": "q8",
+   "text": "I find it hard to concentrate while studying",
+   "domain": "study",
+   "reverse": false
+  }
+ ],
+ "scoring": {
+  "method": "subscale_sum",
+  "range": [
+   0,
+   32
+  ],
+  "bands": [
+   {
+    "min": 0,
+    "max": 10,
+    "key": "few_concerns",
+    "label": "few concerns",
+    "interpretation": {
+     "en": "Your habits suggest few concerns."
+    }
+   },
+   {
+    "min": 11,
+    "max": 20,
+    "key": "some_concerns",
+    "label": "some concerns",
+    "interpretation": {
+     "en": "Your habits suggest some concerns."
+    }
+   },
+   {
+    "min": 21,
+    "max": 32,
+    "key": "many_concerns",
+    "label": "many concerns",
+    "interpretation": {
+     "en": "Your habits suggest many concerns."
+    }
+   }
+  ]
+ },
+ "safetyRules": []
+}

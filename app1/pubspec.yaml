@@ -1,0 +1,91 @@
+name: mindfull_app
+description: MindFull - student and parent wellbeing app (Android).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  flutter_riverpod: ^3.0.0
+  go_router: ^14.6.0
+  dio: ^5.7.0
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  path: ^1.9.0
+
+  # local storage (encrypted SQLite, no code generation needed)
+  sqflite_sqlcipher: ^3.1.0
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.3
+
+  # firebase
+  firebase_core: ^3.8.0
+  firebase_auth: ^5.3.3
+  cloud_firestore: ^5.5.0
+  firebase_messaging: ^15.1.5
+  firebase_app_check: ^0.3.1+3
+  google_sign_in: ^6.2.2
+
+  # platform features
+  flutter_local_notifications: ^18.0.1
+  health: 13.1.4
+  permission_handler: ^11.3.1
+  sensors_plus: ^6.1.0
+  flutter_webrtc: ^0.12.5
+  workmanager: ^0.10.10
+  connectivity_plus: ^6.1.0
+  url_launcher: ^6.3.1
+  package_info_plus: ^8.1.2
+  device_info_plus: ^11.2.0
+  flutter_timezone: ^3.0.1
+  wakelock_plus: ^1.2.8
+
+  # ui
+  lucide_icons_flutter: 4.0.2
+  flutter_animate: ^4.5.2
+  skeletonizer: ^1.4.2
+  fl_chart: ^0.69.2
+  pinput: ^5.0.0
+  google_fonts: ^6.2.1
+
+  # face check-in
+  camera: ^0.11.0+2
+  google_mlkit_face_detection: ^0.13.1
+  speech_to_text: ^7.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.4
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  generate: false
+  assets:
+    - assets/
+    - assets/images/
+
+  # Fonts: run `bash tools/fetch_fonts.sh` once on a machine with internet.
+  # The script downloads the open-licence fonts and uncomments this block.
+  # FONTS_BEGIN
+  # fonts:
+  #   - family: Fraunces
+  #     fonts:
+  #       - asset: assets/fonts/Fraunces-Variable.ttf
+  #       - asset: assets/fonts/Fraunces-Italic-Variable.ttf
+  #         style: italic
+  #   - family: NotoSerifDevanagari
+  #     fonts:
+  #       - asset: assets/fonts/NotoSerifDevanagari-Variable.ttf
+  #   - family: NotoSerifKannada
+  #     fonts:
+  #       - asset: assets/fonts/NotoSerifKannada-Variable.ttf
+  # FONTS_END

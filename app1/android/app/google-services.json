@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "174596287768",
+    "project_id": "mindfull-app-e24fd",
+    "storage_bucket": "mindfull-app-e24fd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:174596287768:android:db1aa1b5efde0d99ac026d",
+        "android_client_info": {
+          "package_name": "com.mindfull.mindfull_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "174596287768-thmk45nnjein9kmnfflnttr1e0bubqdo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWpe5N1LBxfVHdlzy343sC_D6aM7oN0uI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "174596287768-thmk45nnjein9kmnfflnttr1e0bubqdo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

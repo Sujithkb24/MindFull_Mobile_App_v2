@@ -1,0 +1,8 @@
+{
+  "campusEmergency": { "name": "SJCE Mysore", "phone": "1234567890" },
+  "helplines": [
+    { "name": "Tele-MANAS", "number": "14416", "hours": "24x7" },
+    { "name": "KIRAN", "number": "1800-599-0019", "hours": "24x7" },
+    { "name": "Emergency services", "number": "112", "hours": "24x7" }
+  ]
+}

@@ -1,0 +1,176 @@
+[
+ {
+  "id": "box-breathing",
+  "title": "Box breathing in two minutes",
+  "type": "exercise",
+  "description": "A guided box-breathing exercise.",
+  "url": "https://example.org/box-breathing",
+  "source": "Placeholder - replace with reviewed source",
+  "durationMin": 2,
+  "language": "en",
+  "difficulty": "easy",
+  "categories": [
+   "stress",
+   "mindfulness"
+  ],
+  "tags": [
+   "breathing",
+   "exam_stress"
+  ],
+  "audience": "student",
+  "active": true,
+  "reviewedBy": "DEMO-UNREVIEWED",
+  "reviewedAt": "2026-11-01"
+ },
+ {
+  "id": "sleep-hygiene",
+  "title": "Sleep hygiene basics",
+  "type": "article",
+  "description": "Simple habits for better sleep.",
+  "url": "https://example.org/sleep-hygiene",
+  "source": "Placeholder - replace with reviewed source",
+  "durationMin": 6,
+  "language": "en",
+  "difficulty": "easy",
+  "categories": [
+   "sleep"
+  ],
+  "tags": [
+   "sleep_hygiene"
+  ],
+  "audience": "student",
+  "active": true,
+  "reviewedBy": "DEMO-UNREVIEWED",
+  "reviewedAt": "2026-11-01"
+ },
+ {
+  "id": "body-scan",
+  "title": "Ten-minute body scan",
+  "type": "audio",
+  "description": "A calming body-scan audio.",
+  "url": "https://example.org/body-scan",
+  "source": "Placeholder - replace with reviewed source",
+  "durationMin": 10,
+  "language": "en",
+  "difficulty": "easy",
+  "categories": [
+   "mindfulness",
+   "sleep"
+  ],
+  "tags": [
+   "mindfulness",
+   "sleep_hygiene"
+  ],
+  "audience": "student",
+  "active": true,
+  "reviewedBy": "DEMO-UNREVIEWED",
+  "reviewedAt": "2026-11-01"
+ },
+ {
+  "id": "study-breaks",
+  "title": "Study breaks that work",
+  "type": "video",
+  "description": "How to plan short study breaks.",
+  "url": "https://example.org/study-breaks",
+  "source": "Placeholder - replace with reviewed source",
+  "durationMin": 8,
+  "language": "en",
+  "difficulty": "easy",
+  "categories": [
+   "focus"
+  ],
+  "tags": [
+   "study_breaks",
+   "focus"
+  ],
+  "audience": "student",
+  "active": true,
+  "reviewedBy": "DEMO-UNREVIEWED",
+  "reviewedAt": "2026-11-01"
+ },
+ {
+  "id": "walk-habit",
+  "title": "Build a daily walking habit",
+  "type": "article",
+  "description": "Small steps to move more.",
+  "url": "https://example.org/walk",
+  "source": "Placeholder - replace with reviewed source",
+  "durationMin": 5,
+  "language": "en",
+  "difficulty": "easy",
+  "categories": [
+   "activity"
+  ],
+  "tags": [
+   "activity"
+  ],
+  "audience": "student",
+  "active": true,
+  "reviewedBy": "DEMO-UNREVIEWED",
+  "reviewedAt": "2026-11-01"
+ },
+ {
+  "id": "exam-stress-book",
+  "title": "Staying steady through exams",
+  "type": "book",
+  "description": "A short book on exam stress.",
+  "url": "https://example.org/exam-book",
+  "source": "Placeholder - replace with reviewed source",
+  "durationMin": null,
+  "language": "en",
+  "difficulty": "easy",
+  "categories": [
+   "stress"
+  ],
+  "tags": [
+   "exam_stress",
+   "breathing"
+  ],
+  "audience": "student",
+  "active": true,
+  "reviewedBy": "DEMO-UNREVIEWED",
+  "reviewedAt": "2026-11-01"
+ },
+ {
+  "id": "mood-journal",
+  "title": "Mood journaling exercise",
+  "type": "exercise",
+  "description": "A guided journaling prompt set.",
+  "url": "https://example.org/journal",
+  "source": "Placeholder - replace with reviewed source",
+  "durationMin": 10,
+  "language": "en",
+  "difficulty": "easy",
+  "categories": [
+   "mood"
+  ],
+  "tags": [
+   "mindfulness"
+  ],
+  "audience": "student",
+  "active": true,
+  "reviewedBy": "DEMO-UNREVIEWED",
+  "reviewedAt": "2026-11-01"
+ },
+ {
+  "id": "parent-guide-en",
+  "title": "Supporting your child through stress",
+  "type": "article",
+  "description": "A guide for parents.",
+  "url": "https://example.org/parent-guide",
+  "source": "Placeholder - replace with reviewed source",
+  "durationMin": 7,
+  "language": "en",
+  "difficulty": "easy",
+  "categories": [
+   "stress"
+  ],
+  "tags": [
+   "parent_support"
+  ],
+  "audience": "parent",
+  "active": true,
+  "reviewedBy": "DEMO-UNREVIEWED",
+  "reviewedAt": "2026-11-01"
+ }
+]

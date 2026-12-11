@@ -1,0 +1,167 @@
+[
+ {
+  "id": "high_stress",
+  "name": "High academic stress",
+  "active": true,
+  "priority": 10,
+  "cooldownDays": 3,
+  "when": {
+   "all": [
+    {
+     "field": "mood.stress7d",
+     "op": "gte",
+     "value": 4
+    }
+   ],
+   "any": []
+  },
+  "then": {
+   "tags": [
+    {
+     "tag": "breathing",
+     "weight": 3
+    },
+    {
+     "tag": "exam_stress",
+     "weight": 2
+    }
+   ],
+   "reasons": {
+    "en": "Suggested because your stress ratings have been high this week.",
+    "hi": "आपकी इस सप्ताह की तनाव रेटिंग ज़्यादा रही है, इसलिए यह सुझाव है।",
+    "kn": "ಈ ವಾರ ನಿಮ್ಮ ಒತ್ತಡ ರೇಟಿಂಗ್ ಹೆಚ್ಚಾಗಿದ್ದ ಕಾರಣ ಇದನ್ನು ಸೂಚಿಸಲಾಗಿದೆ."
+   }
+  }
+ },
+ {
+  "id": "short_sleep",
+  "name": "Short sleep",
+  "active": true,
+  "priority": 8,
+  "cooldownDays": 3,
+  "when": {
+   "all": [
+    {
+     "field": "sleep.avgHours7d",
+     "op": "lte",
+     "value": 6
+    }
+   ],
+   "any": []
+  },
+  "then": {
+   "tags": [
+    {
+     "tag": "sleep_hygiene",
+     "weight": 3
+    }
+   ],
+   "reasons": {
+    "en": "Suggested because you have been sleeping less than usual.",
+    "hi": "आप सामान्य से कम सो रहे हैं, इसलिए यह सुझाव है।",
+    "kn": "ನೀವು ಸಾಮಾನ್ಯಕ್ಕಿಂತ ಕಡಿಮೆ ನಿದ್ರಿಸುತ್ತಿರುವುದರಿಂದ ಇದನ್ನು ಸೂಚಿಸಲಾಗಿದೆ."
+   }
+  }
+ },
+ {
+  "id": "low_steps",
+  "name": "Low steps",
+  "active": true,
+  "priority": 5,
+  "cooldownDays": 3,
+  "when": {
+   "all": [
+    {
+     "field": "steps.avg7d",
+     "op": "lte",
+     "value": 3000
+    }
+   ],
+   "any": []
+  },
+  "then": {
+   "tags": [
+    {
+     "tag": "activity",
+     "weight": 2
+    }
+   ],
+   "reasons": {
+    "en": "Suggested to help you move a little more.",
+    "hi": "थोड़ा और चलने में मदद के लिए यह सुझाव है।",
+    "kn": "ಸ್ವಲ್ಪ ಹೆಚ್ಚು ಚಲಿಸಲು ಸಹಾಯ ಮಾಡಲು ಇದನ್ನು ಸೂಚಿಸಲಾಗಿದೆ."
+   }
+  }
+ },
+ {
+  "id": "worry_band",
+  "name": "Elevated worry screening",
+  "active": true,
+  "priority": 9,
+  "cooldownDays": 3,
+  "when": {
+   "all": [
+    {
+     "field": "gad7.band",
+     "op": "in",
+     "value": [
+      "moderate",
+      "severe"
+     ]
+    }
+   ],
+   "any": []
+  },
+  "then": {
+   "tags": [
+    {
+     "tag": "breathing",
+     "weight": 2
+    },
+    {
+     "tag": "mindfulness",
+     "weight": 2
+    }
+   ],
+   "reasons": {
+    "en": "Suggested based on your recent worry questionnaire.",
+    "hi": "आपकी हाल की चिंता प्रश्नावली के आधार पर सुझाव।",
+    "kn": "ನಿಮ್ಮ ಇತ್ತೀಚಿನ ಚಿಂತೆ ಪ್ರಶ್ನಾವಳಿಯ ಆಧಾರದ ಮೇಲೆ ಸೂಚನೆ."
+   }
+  }
+ },
+ {
+  "id": "focus_goal",
+  "name": "Focus goal",
+  "active": true,
+  "priority": 4,
+  "cooldownDays": 3,
+  "when": {
+   "all": [
+    {
+     "field": "profile.goals",
+     "op": "contains",
+     "value": "focus"
+    }
+   ],
+   "any": []
+  },
+  "then": {
+   "tags": [
+    {
+     "tag": "study_breaks",
+     "weight": 2
+    },
+    {
+     "tag": "focus",
+     "weight": 2
+    }
+   ],
+   "reasons": {
+    "en": "Suggested because you chose focus as a goal.",
+    "hi": "आपने फोकस को लक्ष्य चुना है, इसलिए यह सुझाव है।",
+    "kn": "ನೀವು ಗಮನವನ್ನು ಗುರಿಯಾಗಿ ಆಯ್ಕೆ ಮಾಡಿದ್ದರಿಂದ ಇದನ್ನು ಸೂಚಿಸಲಾಗಿದೆ."
+   }
+  }
+ }
+]

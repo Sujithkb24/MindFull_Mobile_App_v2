@@ -1,0 +1,9 @@
+{
+ "stress": {"closing": {"en": "You can also try the Steady Breath game in the app.", "hi": "आप ऐप में स्टेडी ब्रेथ गेम भी आज़मा सकते हैं।"},
+            "questions": {"en": ["Show me a breathing exercise", "How do I plan my revision?"], "hi": ["मुझे साँस का अभ्यास बताइए", "मैं अपनी पढ़ाई की योजना कैसे बनाऊँ?"]}},
+ "sleep": {"closing": {"en": "Logging your sleep in the app can help you notice patterns."},
+           "questions": {"en": ["How do I wind down before bed?", "What should I avoid in the evening?"]}},
+ "breathing": {"closing": {"en": "Try it in the Steady Breath game."}, "questions": {"en": ["How can I calm down before an exam?"]}},
+ "anxiety": {"closing": {"en": "If worry is constant, a counsellor can help."}, "questions": {"en": ["Show me a breathing exercise", "How can I sleep better?"]}},
+ "focus": {"closing": {"en": "The Focus Garden game can help you practise attention."}, "questions": {"en": ["How can I manage stress before an exam?"]}}
+}

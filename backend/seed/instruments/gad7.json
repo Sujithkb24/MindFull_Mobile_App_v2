@@ -1,0 +1,165 @@
+{
+ "instrumentId": "gad7",
+ "name": "GAD-7 (worry questionnaire)",
+ "version": 2,
+ "active": true,
+ "minAge": 15,
+ "maxAge": 120,
+ "description": "Seven questions about worry and nervousness over the last two weeks.",
+ "disclaimer": "This is a screening tool for self-reflection, not a diagnosis. Translations require bilingual clinical review.",
+ "timeframe": "Over the last 2 weeks",
+ "translations": {
+  "hi": {
+   "name": "GAD-7 (चिंता प्रश्नावली)",
+   "description": "पिछले दो हफ़्तों में चिंता और घबराहट के बारे में सात प्रश्न।",
+   "disclaimer": "यह आत्म-चिंतन के लिए एक स्क्रीनिंग उपकरण है, निदान नहीं।",
+   "timeframe": "पिछले 2 हफ़्तों में",
+   "responseScale": ["बिल्कुल नहीं", "कई दिन", "आधे से अधिक दिन", "लगभग हर दिन"],
+   "questions": {
+    "q1": "घबराहट, चिंता या बेचैनी महसूस करना",
+    "q2": "चिंता को रोक या नियंत्रित न कर पाना",
+    "q3": "अलग-अलग चीज़ों के बारे में बहुत ज़्यादा चिंता करना",
+    "q4": "आराम करने में कठिनाई",
+    "q5": "इतना बेचैन होना कि एक जगह बैठना मुश्किल हो",
+    "q6": "आसानी से चिढ़ जाना या झुंझला जाना",
+    "q7": "डर लगना, जैसे कि कुछ बुरा होने वाला हो"
+   },
+   "bands": {
+    "minimal": "आपके उत्तर इस प्रश्नावली में पूछे गए लक्षणों का न्यूनतम स्तर दर्शाते हैं।",
+    "mild": "आपके उत्तर इस प्रश्नावली में पूछे गए लक्षणों का हल्का स्तर दर्शाते हैं।",
+    "moderate": "आपके उत्तर इस प्रश्नावली में पूछे गए लक्षणों का मध्यम स्तर दर्शाते हैं।",
+    "severe": "आपके उत्तर इस प्रश्नावली में पूछे गए लक्षणों का गंभीर स्तर दर्शाते हैं।"
+   }
+  },
+  "kn": {
+   "name": "GAD-7 (ಚಿಂತೆ ಪ್ರಶ್ನಾವಳಿ)",
+   "description": "ಕಳೆದ ಎರಡು ವಾರಗಳಲ್ಲಿ ಚಿಂತೆ ಮತ್ತು ಆತಂಕದ ಬಗ್ಗೆ ಏಳು ಪ್ರಶ್ನೆಗಳು.",
+   "disclaimer": "ಇದು ಸ್ವಯಂ ಚಿಂತನೆಗಾಗಿ ಇರುವ ಸ್ಕ್ರೀನಿಂಗ್ ಸಾಧನ, ರೋಗನಿರ್ಣಯವಲ್ಲ.",
+   "timeframe": "ಕಳೆದ 2 ವಾರಗಳಲ್ಲಿ",
+   "responseScale": ["ಇಲ್ಲವೇ ಇಲ್ಲ", "ಹಲವು ದಿನಗಳು", "ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು", "ಬಹುತೇಕ ಪ್ರತಿದಿನ"],
+   "questions": {
+    "q1": "ಆತಂಕ, ಚಿಂತೆ ಅಥವಾ ಅಂಚಿನಲ್ಲಿರುವ ಭಾವನೆ",
+    "q2": "ಚಿಂತೆಯನ್ನು ನಿಲ್ಲಿಸಲು ಅಥವಾ ನಿಯಂತ್ರಿಸಲು ಸಾಧ್ಯವಾಗದಿರುವುದು",
+    "q3": "ಬೇರೆ ಬೇರೆ ವಿಷಯಗಳ ಬಗ್ಗೆ ಅತಿಯಾಗಿ ಚಿಂತಿಸುವುದು",
+    "q4": "ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಕಷ್ಟವಾಗುವುದು",
+    "q5": "ಒಂದು ಕಡೆ ಕೂರಲು ಕಷ್ಟವಾಗುವಷ್ಟು ಚಡಪಡಿಕೆ",
+    "q6": "ಸುಲಭವಾಗಿ ಕಿರಿಕಿರಿ ಅಥವಾ ಸಿಡುಕು ಅನುಭವಿಸುವುದು",
+    "q7": "ಏನೋ ಕೆಟ್ಟದ್ದು ಆಗಬಹುದು ಎಂಬ ಭಯ ಅನುಭವಿಸುವುದು"
+   },
+   "bands": {
+    "minimal": "ನಿಮ್ಮ ಉತ್ತರಗಳು ಈ ಪ್ರಶ್ನಾವಳಿ ಕೇಳುವ ಲಕ್ಷಣಗಳ ಕನಿಷ್ಠ ಮಟ್ಟವನ್ನು ಸೂಚಿಸುತ್ತವೆ.",
+    "mild": "ನಿಮ್ಮ ಉತ್ತರಗಳು ಈ ಪ್ರಶ್ನಾವಳಿ ಕೇಳುವ ಲಕ್ಷಣಗಳ ಸೌಮ್ಯ ಮಟ್ಟವನ್ನು ಸೂಚಿಸುತ್ತವೆ.",
+    "moderate": "ನಿಮ್ಮ ಉತ್ತರಗಳು ಈ ಪ್ರಶ್ನಾವಳಿ ಕೇಳುವ ಲಕ್ಷಣಗಳ ಮಧ್ಯಮ ಮಟ್ಟವನ್ನು ಸೂಚಿಸುತ್ತವೆ.",
+    "severe": "ನಿಮ್ಮ ಉತ್ತರಗಳು ಈ ಪ್ರಶ್ನಾವಳಿ ಕೇಳುವ ಲಕ್ಷಣಗಳ ತೀವ್ರ ಮಟ್ಟವನ್ನು ಸೂಚಿಸುತ್ತವೆ."
+   }
+  }
+ },
+ "responseScale": [
+  {
+   "value": 0,
+   "label": "Not at all"
+  },
+  {
+   "value": 1,
+   "label": "Several days"
+  },
+  {
+   "value": 2,
+   "label": "More than half the days"
+  },
+  {
+   "value": 3,
+   "label": "Nearly every day"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Feeling nervous, anxious, or on edge",
+   "domain": "anxiety",
+   "reverse": false
+  },
+  {
+   "id": "q2",
+   "text": "Not being able to stop or control worrying",
+   "domain": "anxiety",
+   "reverse": false
+  },
+  {
+   "id": "q3",
+   "text": "Worrying too much about different things",
+   "domain": "anxiety",
+   "reverse": false
+  },
+  {
+   "id": "q4",
+   "text": "Trouble relaxing",
+   "domain": "anxiety",
+   "reverse": false
+  },
+  {
+   "id": "q5",
+   "text": "Being so restless that it is hard to sit still",
+   "domain": "anxiety",
+   "reverse": false
+  },
+  {
+   "id": "q6",
+   "text": "Becoming easily annoyed or irritable",
+   "domain": "anxiety",
+   "reverse": false
+  },
+  {
+   "id": "q7",
+   "text": "Feeling afraid, as if something awful might happen",
+   "domain": "anxiety",
+   "reverse": false
+  }
+ ],
+ "scoring": {
+  "method": "sum",
+  "range": [
+   0,
+   21
+  ],
+  "bands": [
+   {
+    "min": 0,
+    "max": 4,
+    "key": "minimal",
+    "label": "Minimal",
+    "interpretation": {
+     "en": "Your answers suggest a minimal level of the symptoms this questionnaire asks about."
+    }
+   },
+   {
+    "min": 5,
+    "max": 9,
+    "key": "mild",
+    "label": "Mild",
+    "interpretation": {
+     "en": "Your answers suggest a mild level of the symptoms this questionnaire asks about."
+    }
+   },
+   {
+    "min": 10,
+    "max": 14,
+    "key": "moderate",
+    "label": "Moderate",
+    "interpretation": {
+     "en": "Your answers suggest a moderate level of the symptoms this questionnaire asks about."
+    }
+   },
+   {
+    "min": 15,
+    "max": 21,
+    "key": "severe",
+    "label": "Severe",
+    "interpretation": {
+     "en": "Your answers suggest a severe level of the symptoms this questionnaire asks about."
+    }
+   }
+  ]
+ },
+ "safetyRules": []
+}

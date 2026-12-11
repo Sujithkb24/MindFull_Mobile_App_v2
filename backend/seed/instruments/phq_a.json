@@ -1,0 +1,200 @@
+{
+ "instrumentId": "phq_a",
+ "name": "PHQ-A (mood questionnaire for teens)",
+ "version": 2,
+ "active": true,
+ "minAge": 15,
+ "maxAge": 17,
+ "description": "Nine questions about mood over the last two weeks, adapted for ages 15 to 17.",
+ "disclaimer": "This is a screening tool for self-reflection, not a diagnosis. Adapted from validated PHQ measures for adolescent use. Translations require bilingual clinical review.",
+ "timeframe": "Over the last 2 weeks",
+ "translations": {
+  "hi": {
+   "name": "PHQ-A (किशोरों के लिए मनोदशा प्रश्नावली)",
+   "description": "पिछले दो हफ़्तों में मनोदशा के बारे में नौ प्रश्न, 15 से 17 वर्ष की आयु के लिए।",
+   "disclaimer": "यह आत्म-चिंतन के लिए एक स्क्रीनिंग उपकरण है, निदान नहीं।",
+   "timeframe": "पिछले 2 हफ़्तों में",
+   "responseScale": ["बिल्कुल नहीं", "कई दिन", "आधे से अधिक दिन", "लगभग हर दिन"],
+   "questions": {
+    "q1": "पढ़ाई, खेल या शौक जैसे कामों में रुचि या आनंद न लगना",
+    "q2": "उदास, निराश या हताश महसूस करना",
+    "q3": "सोने में परेशानी, नींद न आना या बहुत ज़्यादा सोना",
+    "q4": "थकान महसूस करना या ऊर्जा की कमी",
+    "q5": "भूख न लगना या ज़रूरत से ज़्यादा खाना",
+    "q6": "अपने बारे में बुरा महसूस करना, या यह लगना कि आपने खुद को या अपने परिवार को निराश किया है",
+    "q7": "पढ़ाई या स्कूल के काम जैसी चीज़ों में ध्यान लगाने में कठिनाई",
+    "q8": "इतना धीरे चलना या बोलना कि दूसरों को भी दिखे, या इतना बेचैन होना कि बहुत ज़्यादा हिलते-डुलते रहना",
+    "q9": "यह सोचना कि मर जाना बेहतर होगा, या किसी तरह खुद को नुकसान पहुँचाने के विचार"
+   },
+   "bands": {
+    "minimal": "आपके उत्तर इस प्रश्नावली में पूछे गए लक्षणों का न्यूनतम स्तर दर्शाते हैं।",
+    "mild": "आपके उत्तर इस प्रश्नावली में पूछे गए लक्षणों का हल्का स्तर दर्शाते हैं।",
+    "moderate": "आपके उत्तर इस प्रश्नावली में पूछे गए लक्षणों का मध्यम स्तर दर्शाते हैं।",
+    "moderately_severe": "आपके उत्तर इस प्रश्नावली में पूछे गए लक्षणों का मध्यम-गंभीर स्तर दर्शाते हैं।",
+    "severe": "आपके उत्तर इस प्रश्नावली में पूछे गए लक्षणों का गंभीर स्तर दर्शाते हैं।"
+   }
+  },
+  "kn": {
+   "name": "PHQ-A (ಹದಿಹರೆಯದವರಿಗಾಗಿ ಮನಸ್ಥಿತಿ ಪ್ರಶ್ನಾವಳಿ)",
+   "description": "ಕಳೆದ ಎರಡು ವಾರಗಳಲ್ಲಿ ಮನಸ್ಥಿತಿಯ ಬಗ್ಗೆ ಒಂಬತ್ತು ಪ್ರಶ್ನೆಗಳು, 15 ರಿಂದ 17 ವರ್ಷ ವಯಸ್ಸಿನವರಿಗೆ.",
+   "disclaimer": "ಇದು ಸ್ವಯಂ ಚಿಂತನೆಗಾಗಿ ಇರುವ ಸ್ಕ್ರೀನಿಂಗ್ ಸಾಧನ, ರೋಗನಿರ್ಣಯವಲ್ಲ.",
+   "timeframe": "ಕಳೆದ 2 ವಾರಗಳಲ್ಲಿ",
+   "responseScale": ["ಇಲ್ಲವೇ ಇಲ್ಲ", "ಹಲವು ದಿನಗಳು", "ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನಗಳು", "ಬಹುತೇಕ ಪ್ರತಿದಿನ"],
+   "questions": {
+    "q1": "ಓದು, ಆಟ ಅಥವಾ ಹವ್ಯಾಸಗಳಂತಹ ಚಟುವಟಿಕೆಗಳಲ್ಲಿ ಆಸಕ್ತಿ ಅಥವಾ ಸಂತೋಷ ಕಡಿಮೆಯಾಗುವುದು",
+    "q2": "ದುಃಖ, ಖಿನ್ನತೆ ಅಥವಾ ನಿರಾಶೆ ಅನುಭವಿಸುವುದು",
+    "q3": "ನಿದ್ರೆ ಬರದಿರುವುದು, ನಿದ್ರೆಯಲ್ಲಿ ಎಚ್ಚರವಾಗುವುದು ಅಥವಾ ಅತಿಯಾಗಿ ಮಲಗುವುದು",
+    "q4": "ಆಯಾಸ ಅನುಭವಿಸುವುದು ಅಥವಾ ಶಕ್ತಿ ಕಡಿಮೆ ಇರುವುದು",
+    "q5": "ಹಸಿವೆ ಇಲ್ಲದಿರುವುದು ಅಥವಾ ಅತಿಯಾಗಿ ತಿನ್ನುವುದು",
+    "q6": "ನಿಮ್ಮ ಬಗ್ಗೆ ಕೆಟ್ಟದಾಗಿ ಅನಿಸುವುದು, ಅಥವಾ ನಿಮ್ಮನ್ನು ಅಥವಾ ನಿಮ್ಮ ಕುಟುಂಬವನ್ನು ನಿರಾಶೆಗೊಳಿಸಿದ್ದೀರಿ ಎಂದು ಭಾವಿಸುವುದು",
+    "q7": "ಓದು ಅಥವಾ ಶಾಲಾ ಕೆಲಸದಂತಹ ವಿಷಯಗಳಲ್ಲಿ ಗಮನ ಕೇಂದ್ರೀಕರಿಸಲು ಕಷ್ಟವಾಗುವುದು",
+    "q8": "ಇತರರಿಗೆ ಗಮನಕ್ಕೆ ಬರುವಷ್ಟು ನಿಧಾನವಾಗಿ ಚಲಿಸುವುದು ಅಥವಾ ಮಾತನಾಡುವುದು, ಅಥವಾ ಅತಿಯಾಗಿ ಚಡಪಡಿಸುವುದು",
+    "q9": "ಸತ್ತರೆ ಒಳ್ಳೆಯದು ಎಂಬ ಆಲೋಚನೆ, ಅಥವಾ ಯಾವುದಾದರೂ ರೀತಿಯಲ್ಲಿ ನಿಮಗೆ ನೀವೇ ಹಾನಿ ಮಾಡಿಕೊಳ್ಳುವ ಯೋಚನೆ"
+   },
+   "bands": {
+    "minimal": "ನಿಮ್ಮ ಉತ್ತರಗಳು ಈ ಪ್ರಶ್ನಾವಳಿ ಕೇಳುವ ಲಕ್ಷಣಗಳ ಕನಿಷ್ಠ ಮಟ್ಟವನ್ನು ಸೂಚಿಸುತ್ತವೆ.",
+    "mild": "ನಿಮ್ಮ ಉತ್ತರಗಳು ಈ ಪ್ರಶ್ನಾವಳಿ ಕೇಳುವ ಲಕ್ಷಣಗಳ ಸೌಮ್ಯ ಮಟ್ಟವನ್ನು ಸೂಚಿಸುತ್ತವೆ.",
+    "moderate": "ನಿಮ್ಮ ಉತ್ತರಗಳು ಈ ಪ್ರಶ್ನಾವಳಿ ಕೇಳುವ ಲಕ್ಷಣಗಳ ಮಧ್ಯಮ ಮಟ್ಟವನ್ನು ಸೂಚಿಸುತ್ತವೆ.",
+    "moderately_severe": "ನಿಮ್ಮ ಉತ್ತರಗಳು ಈ ಪ್ರಶ್ನಾವಳಿ ಕೇಳುವ ಲಕ್ಷಣಗಳ ಮಧ್ಯಮ-ತೀವ್ರ ಮಟ್ಟವನ್ನು ಸೂಚಿಸುತ್ತವೆ.",
+    "severe": "ನಿಮ್ಮ ಉತ್ತರಗಳು ಈ ಪ್ರಶ್ನಾವಳಿ ಕೇಳುವ ಲಕ್ಷಣಗಳ ತೀವ್ರ ಮಟ್ಟವನ್ನು ಸೂಚಿಸುತ್ತವೆ."
+   }
+  }
+ },
+ "responseScale": [
+  {
+   "value": 0,
+   "label": "Not at all"
+  },
+  {
+   "value": 1,
+   "label": "Several days"
+  },
+  {
+   "value": 2,
+   "label": "More than half the days"
+  },
+  {
+   "value": 3,
+   "label": "Nearly every day"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Little interest or pleasure in doing things, such as school, hobbies, or sports",
+   "domain": "mood",
+   "reverse": false
+  },
+  {
+   "id": "q2",
+   "text": "Feeling down, depressed, or hopeless",
+   "domain": "mood",
+   "reverse": false
+  },
+  {
+   "id": "q3",
+   "text": "Trouble falling or staying asleep, or sleeping too much",
+   "domain": "sleep",
+   "reverse": false
+  },
+  {
+   "id": "q4",
+   "text": "Feeling tired or having little energy",
+   "domain": "energy",
+   "reverse": false
+  },
+  {
+   "id": "q5",
+   "text": "Poor appetite or overeating",
+   "domain": "appetite",
+   "reverse": false
+  },
+  {
+   "id": "q6",
+   "text": "Feeling bad about yourself, or that you are a failure or have let yourself or your family down",
+   "domain": "self_worth",
+   "reverse": false
+  },
+  {
+   "id": "q7",
+   "text": "Trouble concentrating on things, such as reading or schoolwork",
+   "domain": "focus",
+   "reverse": false
+  },
+  {
+   "id": "q8",
+   "text": "Moving or speaking so slowly that other people could have noticed, or being so restless that you have been moving around a lot more than usual",
+   "domain": "psychomotor",
+   "reverse": false
+  },
+  {
+   "id": "q9",
+   "text": "Thoughts that you would be better off dead, or of hurting yourself in some way",
+   "domain": "safety",
+   "reverse": false
+  }
+ ],
+ "scoring": {
+  "method": "sum",
+  "range": [
+   0,
+   27
+  ],
+  "bands": [
+   {
+    "min": 0,
+    "max": 4,
+    "key": "minimal",
+    "label": "Minimal",
+    "interpretation": {
+     "en": "Your answers suggest a minimal level of the symptoms this questionnaire asks about."
+    }
+   },
+   {
+    "min": 5,
+    "max": 9,
+    "key": "mild",
+    "label": "Mild",
+    "interpretation": {
+     "en": "Your answers suggest a mild level of the symptoms this questionnaire asks about."
+    }
+   },
+   {
+    "min": 10,
+    "max": 14,
+    "key": "moderate",
+    "label": "Moderate",
+    "interpretation": {
+     "en": "Your answers suggest a moderate level of the symptoms this questionnaire asks about."
+    }
+   },
+   {
+    "min": 15,
+    "max": 19,
+    "key": "moderately_severe",
+    "label": "Moderately severe",
+    "interpretation": {
+     "en": "Your answers suggest a moderately severe level of the symptoms this questionnaire asks about."
+    }
+   },
+   {
+    "min": 20,
+    "max": 27,
+    "key": "severe",
+    "label": "Severe",
+    "interpretation": {
+     "en": "Your answers suggest a severe level of the symptoms this questionnaire asks about."
+    }
+   }
+  ]
+ },
+ "safetyRules": [
+  {
+   "questionId": "q9",
+   "op": "gte",
+   "value": 1,
+   "flag": "self_harm_ideation",
+   "severity": "critical"
+  }
+ ]
+}

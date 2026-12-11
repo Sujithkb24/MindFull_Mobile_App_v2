@@ -1,0 +1,19 @@
+name: ci
+on: [pull_request, push]
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -r core-api/requirements.txt
+      - run: cd core-api && ruff check app && ENABLE_SCHEDULER=false pytest -q
+  rag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install numpy rank-bm25 pydantic-settings fastapi pytest google-cloud-firestore
+      - run: cd rag-service && EMBED_MODEL=hash pytest -q

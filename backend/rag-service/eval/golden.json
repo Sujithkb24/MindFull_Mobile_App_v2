@@ -1,0 +1,14 @@
+[
+ {"q": "How can I manage stress before my exam?", "lang": "en", "expectDocs": ["stress-exam-001"]},
+ {"q": "I feel so stressed about exams", "lang": "en", "expectDocs": ["stress-exam-001"]},
+ {"q": "how to sleep better at night", "lang": "en", "expectDocs": ["sleep-001"]},
+ {"q": "trouble falling asleep tips", "lang": "en", "expectDocs": ["sleep-001"]},
+ {"q": "show me a breathing exercise", "lang": "en", "expectDocs": ["breathing-001"]},
+ {"q": "how to calm down with slow breathing", "lang": "en", "expectDocs": ["breathing-001"]},
+ {"q": "I keep overthinking and worrying", "lang": "en", "expectDocs": ["anxiety-001"]},
+ {"q": "how do I concentrate while studying", "lang": "en", "expectDocs": ["focus-001"]},
+ {"q": "what is the capital of France", "lang": "en", "answerable": false},
+ {"q": "best pizza recipe with cheese", "lang": "en", "answerable": false},
+ {"q": "परीक्षा के तनाव को कैसे कम करें", "lang": "hi", "expectDocs": ["stress-exam-001-hi", "stress-exam-001"]},
+ {"q": "फुटबॉल मैच का स्कोर क्या है", "lang": "hi", "answerable": false}
+]

@@ -1,0 +1,25 @@
+services:
+  core-api:
+    build: ./core-api
+    ports: ["8000:8000"]
+    env_file: ./core-api/.env.example
+    environment:
+      FIRESTORE_EMULATOR_HOST: host.docker.internal:8080
+      FIREBASE_AUTH_EMULATOR_HOST: host.docker.internal:9099
+      RAG_SERVICE_URL: http://rag-service:8001
+      DATA_DIR: /data
+    volumes: ["./data:/data"]
+    extra_hosts: ["host.docker.internal:host-gateway"]
+  rag-service:
+    build: ./rag-service
+    ports: ["8001:8001"]
+    environment:
+      FIRESTORE_EMULATOR_HOST: host.docker.internal:8080
+      DATA_DIR: /data
+    volumes: ["./data:/data"]
+    extra_hosts: ["host.docker.internal:host-gateway"]
+  coturn:
+    image: coturn/coturn
+    profiles: ["turn"]
+    network_mode: host
+    command: ["-n", "--use-auth-secret", "--static-auth-secret=dev-turn-secret", "--realm=mindfull.local"]

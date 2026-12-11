@@ -1,0 +1,86 @@
+[
+ {
+  "id": "first_breath",
+  "key": "first_breath",
+  "title": "First breath",
+  "description": "Complete your first breathing session",
+  "icon": "first_breath",
+  "points": 10,
+  "criteria": {
+   "metric": "breathingSessions",
+   "op": "gte",
+   "value": 1
+  },
+  "active": true
+ },
+ {
+  "id": "breath_5",
+  "key": "breath_5",
+  "title": "Steady breather",
+  "description": "Complete 5 breathing sessions",
+  "icon": "breath_5",
+  "points": 25,
+  "criteria": {
+   "metric": "breathingSessions",
+   "op": "gte",
+   "value": 5
+  },
+  "active": true
+ },
+ {
+  "id": "first_game",
+  "key": "first_game",
+  "title": "Getting started",
+  "description": "Play your first game",
+  "icon": "first_game",
+  "points": 10,
+  "criteria": {
+   "metric": "gamesPlayed",
+   "op": "gte",
+   "value": 1
+  },
+  "active": true
+ },
+ {
+  "id": "streak_3",
+  "key": "streak_3",
+  "title": "Three in a row",
+  "description": "Keep a 3-day streak",
+  "icon": "streak_3",
+  "points": 20,
+  "criteria": {
+   "metric": "currentStreakDays",
+   "op": "gte",
+   "value": 3
+  },
+  "active": true
+ },
+ {
+  "id": "streak_7",
+  "key": "streak_7",
+  "title": "Week of calm",
+  "description": "Keep a 7-day streak",
+  "icon": "streak_7",
+  "points": 50,
+  "criteria": {
+   "metric": "currentStreakDays",
+   "op": "gte",
+   "value": 7
+  },
+  "active": true
+ },
+ {
+  "id": "games_25",
+  "key": "games_25",
+  "title": "Regular player",
+  "description": "Play 25 games",
+  "icon": "games_25",
+  "points": 40,
+  "criteria": {
+   "metric": "gamesPlayed",
+   "op": "gte",
+   "value": 25
+  },
+  "active": true
+ }
+]
